@@ -1,0 +1,24 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Arquivos locais de inicializacao
+Start.bat
+Start.txt
+stop_convertFilme.txt
+
+# Ambientes e editores
+.env
+.vscode/
+.idea/
+
+# Logs e arquivos temporarios
+*.log
+*.tmp
+*.bak
+
+# Sistema Windows
+Thumbs.db
+Desktop.ini
