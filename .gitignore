@@ -5,7 +5,6 @@ __pycache__/
 *.py[cod]
 
 # Arquivos locais de inicializacao
-Start.bat
 Start.txt
 stop_convertFilme.txt
 
